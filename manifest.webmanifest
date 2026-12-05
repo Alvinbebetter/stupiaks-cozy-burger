@@ -1,0 +1,10 @@
+{
+  "name": "阿笨的猪堡店 · Cozy Burger",
+  "short_name": "阿笨猪堡",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#f8ecd6",
+  "theme_color": "#f5c65c"
+}
