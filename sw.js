@@ -1,4 +1,4 @@
-const CACHE = "stupiaks-cozy-v5";
+const CACHE = "stupiaks-cozy-v7";
 self.addEventListener("install", (e) => {
   e.waitUntil(
     caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./brand.jpg"])).then(() => self.skipWaiting()),
